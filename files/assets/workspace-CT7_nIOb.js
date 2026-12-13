@@ -1,0 +1,1 @@
+import{s as e}from"./rolldown-runtime-DJdMvP4l.js";import{eo as t,io as n}from"./index-D0MyRdHJ.js";import{a as r,d as i}from"./pdf-store-kLwt2aMu.js";var a=e(n());function o(){let e=t();return(0,a.useEffect)(()=>{let t=r.get?.()??[];t.length&&i.handOff(t),e({to:`/tools/$slug`,params:{slug:`edit`},replace:!0})},[e]),null}export{o as component};

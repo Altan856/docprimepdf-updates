@@ -1,0 +1,1 @@
+import{to as e}from"./index-D0MyRdHJ.js";var t=e(),n=()=>(0,t.jsx)(`div`,{className:`p-6 text-sm`,children:`Nicht gefunden`});export{n as notFoundComponent};

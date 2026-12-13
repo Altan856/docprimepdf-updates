@@ -1,0 +1,1 @@
+import{Ia as e,Xa as t,no as n}from"./index-D0MyRdHJ.js";var r=t({method:`POST`}).middleware([e]).handler(n(`8ecb1433771834ac6a239b38c417c645dd2714205d9580721dd93c3026cffb74`));t({method:`GET`}).middleware([e]).handler(n(`3b1dc24f8d0112b7741b6bfe07f07c2e36785ec677cf2ff19104b4e7d49c3f39`));export{r as padesSign};

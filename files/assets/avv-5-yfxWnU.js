@@ -1,0 +1,1 @@
+import{t as e}from"./LegalLayout-B7SMwIOe.js";import{to as t}from"./index-D0MyRdHJ.js";var n=t(),r=()=>(0,n.jsx)(e,{title:`Auftragsverarbeitungsvertrag (AVV)`,children:(0,n.jsx)(`p`,{children:`Der Text konnte gerade nicht geladen werden. Bitte lade die Seite neu.`})});export{r as errorComponent};
